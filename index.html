@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Republic of Sementria | Official Government Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --flag-red: #c41e21;
+            --flag-blue: #0047ff;
+            --flag-green: #00c800;
+            --flag-gold: #ffd700;
+            --sementria-dark: #1a1a1a;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+        
+        .bg-flag-red { background-color: var(--flag-red); }
+        .bg-flag-blue { background-color: var(--flag-blue); }
+        .text-flag-gold { color: var(--flag-gold); }
+        .border-flag-gold { border-color: var(--flag-gold); }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in { animation: fadeIn 0.8s ease-out forwards; }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--flag-gold);
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-200 py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="logo-container">
+            <!-- Recreated Government Logo from Screenshot -->
+            <div class="h-12 w-[2px] bg-black"></div>
+            <div class="flex flex-col">
+                <svg class="w-8 h-10 mb-1" viewBox="0 0 40 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 5L35 25L20 45L5 25L20 5Z" fill="#00c800" stroke="#ffd700" stroke-width="2"/>
+                </svg>
+                <span class="text-sm font-black uppercase tracking-tight text-black leading-none">Sementrian Government</span>
+            </div>
+        </div>
+        
+        <div class="hidden lg:flex space-x-8 text-xs font-bold uppercase tracking-widest">
+            <a href="#about" class="nav-link hover:text-red-700">The Nation</a>
+            <a href="#symbols" class="nav-link hover:text-red-700">Symbols</a>
+            <a href="#government" class="nav-link hover:text-red-700">Government</a>
+            <a href="#citizenship" class="nav-link hover:text-red-700">Citizenship</a>
+        </div>
+
+        <button class="bg-gray-900 text-white px-6 py-2 rounded-full text-xs font-bold hover:bg-black transition-all shadow-lg flex items-center">
+            <span class="w-2 h-2 bg-green-500 rounded-full mr-2 animate-pulse"></span>
+            E-SERVICES LOGIN
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-[85vh] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=2070" alt="Sementria Landscape" class="w-full h-full object-cover brightness-[0.3]">
+        </div>
+        <div class="relative z-10 text-center px-4 max-w-5xl animate-fade-in">
+            <h2 class="text-6xl md:text-8xl text-white mb-6 leading-tight drop-shadow-lg">Oh Sementria</h2>
+            <p class="text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light italic tracking-wide">Glorious forever will Sementria stand</p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="#about" class="bg-flag-red text-white px-10 py-4 rounded-full font-bold hover:bg-red-800 transition shadow-xl border-b-4 border-red-900">National Charter</a>
+                <a href="#citizenship" class="bg-white text-gray-900 px-10 py-4 rounded-full font-bold hover:bg-gray-100 transition shadow-xl">Apply for E-Residency</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Symbols Section -->
+    <section id="symbols" class="py-24 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="order-2 md:order-1">
+                    <div class="p-12 bg-gray-50 rounded-3xl border border-gray-100 shadow-inner flex justify-center">
+                        <!-- National Flag Still Displayed as the National Symbol -->
+                        <svg viewBox="0 0 100 60" class="w-full max-w-md h-auto rounded-lg shadow-2xl">
+                            <rect width="65" height="60" fill="#c41e21" />
+                            <path d="M0 60 L65 15 L65 35 L0 60 Z" fill="#00c800" />
+                            <path d="M15 10 L22 20 L15 30 L8 20 Z" fill="#00c800" stroke="#ffd700" stroke-width="1"/>
+                            <polygon points="45,45 47,52 54,52 49,56 51,63 45,59 39,63 41,56 36,52 43,52" fill="#ffd700" />
+                            <rect x="65" width="2" height="60" fill="#ffd700" />
+                            <rect x="67" width="33" height="60" fill="#0047ff" />
+                            <g fill="white">
+                                <polygon points="83.5,15 84.5,18 87.5,18 85,20 86,23 83.5,21 81,23 82,20 79.5,18 82.5,18" />
+                                <polygon points="73.5,25 74.5,28 77.5,28 75,30 76,33 73.5,31 71,33 72,30 69.5,28 72.5,28" />
+                                <polygon points="93.5,25 94.5,28 97.5,28 95,30 96,33 93.5,31 91,33 92,30 89.5,28 92.5,28" />
+                                <polygon points="78.5,40 79.5,43 82.5,43 80,45 81,48 78.5,46 76,48 77,45 74.5,43 77.5,43" />
+                                <polygon points="88.5,40 89.5,43 92.5,43 90,45 91,48 88.5,46 86,48 87,45 84.5,43 87.5,43" />
+                            </g>
+                            <path d="M78 26 L88 26 L88 36 L85 36 L85 30 L82 30 L82 33 L78 33 Z" fill="none" stroke="#ffd700" stroke-width="1.2" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2">
+                    <h3 class="text-4xl font-bold mb-6 text-gray-900">National Symbols</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed text-lg">The Sementrian Flag is a tapestry of our values. The <strong>Red Field</strong> represents the vigor and courage of our people, while the <strong>Green Diagonal</strong> signifies our deep roots in the earth.</p>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-flag-blue rounded flex-shrink-0 mt-1 mr-4"></div>
+                            <div>
+                                <h4 class="font-bold">The Blue Band</h4>
+                                <p class="text-sm text-gray-500">Represents the vastness of the sky and the global reach of our digital community.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="logo-container mr-4">
+                                <div class="h-8 w-[2px] bg-black"></div>
+                                <svg class="w-6 h-8" viewBox="0 0 40 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20 5L35 25L20 45L5 25L20 5Z" fill="#00c800" stroke="#ffd700" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">The Government Seal</h4>
+                                <p class="text-sm text-gray-500">The green diamond lozenge represents the sovereign strength and clarity of our administration.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h3 class="text-3xl font-bold mb-6 text-red-900">A Sovereign Vision</h3>
+                <div class="space-y-4 text-gray-600 leading-relaxed text-lg">
+                    <p>The Republic of Sementria stands as a testament to the possibility of a new kind of nationhood. Founded by a collective of visionary environmentalists and legal scholars, we prioritize the health of our planet and the liberty of our citizens.</p>
+                    <div class="pt-6 grid grid-cols-2 gap-4">
+                        <div class="bg-white p-5 rounded-2xl border border-gray-100 shadow-sm">
+                            <p class="text-3xl font-bold text-red-700">28</p>
+                            <p class="text-[10px] text-gray-500 uppercase tracking-widest font-bold">Verified Citizens</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-gray-100 shadow-sm">
+                            <p class="text-3xl font-bold text-blue-700">100%</p>
+                            <p class="text-[10px] text-gray-500 uppercase tracking-widest font-bold">Clean Energy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative group">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&q=80&w=2070" class="rounded-3xl shadow-2xl z-10 relative group-hover:scale-[1.02] transition-transform duration-500" alt="Sementria Valley">
+                <div class="absolute -bottom-6 -left-6 w-48 h-48 bg-flag-red/10 rounded-3xl -z-10"></div>
+                <div class="absolute -top-6 -right-6 w-48 h-48 bg-flag-blue/10 rounded-3xl -z-10"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Government Section -->
+    <section id="government" class="bg-gray-900 py-24 px-6 text-white">
+        <div class="max-w-7xl mx-auto text-center mb-16">
+            <h3 class="text-4xl font-bold mb-4">The Government</h3>
+            <div class="w-24 h-1 bg-flag-gold mx-auto mb-6"></div>
+            <p class="text-gray-400 max-w-2xl mx-auto">The sovereign leadership of Sementria, ensuring peace and progress across our domain.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-10 max-w-7xl mx-auto">
+            <!-- President -->
+            <div class="bg-gray-800/50 p-8 rounded-3xl border border-gray-700 hover:border-flag-gold transition group">
+                <div class="w-24 h-24 bg-gray-700 rounded-full mb-6 mx-auto overflow-hidden ring-4 ring-gray-800 group-hover:ring-flag-gold transition">
+                    <img src="https://placehold.co/100x100/c41e21/ffffff?text=PT" alt="President Testix">
+                </div>
+                <h4 class="text-xl font-bold text-center">President Testix</h4>
+                <p class="text-flag-gold text-center text-xs uppercase font-bold mb-4 tracking-widest">President</p>
+            </div>
+            <!-- High Commander 1 -->
+            <div class="bg-gray-800/50 p-8 rounded-3xl border border-gray-700 hover:border-flag-gold transition group">
+                <div class="w-24 h-24 bg-gray-700 rounded-full mb-6 mx-auto overflow-hidden ring-4 ring-gray-800 group-hover:ring-flag-gold transition">
+                    <img src="https://placehold.co/100x100/00c800/ffffff?text=GL" alt="General Longbird">
+                </div>
+                <h4 class="text-xl font-bold text-center">General Longbird</h4>
+                <p class="text-flag-gold text-center text-xs uppercase font-bold mb-4 tracking-widest">High Commander</p>
+            </div>
+            <!-- High Commander 2 -->
+            <div class="bg-gray-800/50 p-8 rounded-3xl border border-gray-700 hover:border-flag-gold transition group">
+                <div class="w-24 h-24 bg-gray-700 rounded-full mb-6 mx-auto overflow-hidden ring-4 ring-gray-800 group-hover:ring-flag-gold transition">
+                    <img src="https://placehold.co/100x100/0047ff/ffffff?text=TC" alt="Tyler Courtney">
+                </div>
+                <h4 class="text-xl font-bold text-center">Tyler Courtney</h4>
+                <p class="text-flag-gold text-center text-xs uppercase font-bold mb-4 tracking-widest">High Commander</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Citizenship Section -->
+    <section id="citizenship" class="py-24 px-6 bg-gray-50">
+        <div class="max-w-6xl mx-auto bg-white rounded-[3rem] p-8 md:p-16 shadow-2xl relative overflow-hidden border border-gray-100">
+            <div class="absolute -top-10 -right-10 w-64 h-64 bg-flag-blue/5 rounded-full"></div>
+            <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-flag-red/5 rounded-full"></div>
+            
+            <div class="relative z-10">
+                <div class="grid lg:grid-cols-2 gap-16">
+                    <div>
+                        <span class="text-flag-red font-bold text-xs uppercase tracking-widest mb-4 block">New Frontiers</span>
+                        <h3 class="text-5xl font-bold mb-6 text-gray-900 leading-tight">Join Our Global <br>Community</h3>
+                        <p class="text-gray-600 mb-8 leading-relaxed text-lg font-light">Sementrian citizenship is more than a status; it's a commitment to a better future.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center p-4 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-md transition">
+                                <div class="w-12 h-12 bg-flag-red text-white rounded-xl flex items-center justify-center mr-4">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m4 0h1m-7 4h12a2 2 0 002-2V5a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm">Official E-Passport</h4>
+                                    <p class="text-xs text-gray-500">Secure digital identity recognized by all Sementrian entities.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-10 rounded-[2rem] shadow-inner border border-gray-200">
+                        <form id="citizenshipForm" class="space-y-6">
+                            <div>
+                                <label class="block text-[10px] font-bold uppercase text-gray-400 mb-2 tracking-widest">Full Legal Name</label>
+                                <input type="text" placeholder="Johnathan Doe" class="w-full px-5 py-4 bg-white border border-gray-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-flag-red transition shadow-sm">
+                            </div>
+                            <button type="button" onclick="submitApplication()" class="w-full bg-flag-red text-white font-bold py-5 rounded-2xl hover:bg-red-800 transition transform hover:scale-[1.01] shadow-xl border-b-4 border-red-900">
+                                Send Application
+                            </button>
+                        </form>
+                        <div id="formFeedback" class="hidden mt-4 p-6 bg-green-50 text-green-800 text-sm font-medium rounded-2xl text-center border border-green-100 animate-fade-in">
+                            <p class="font-bold text-lg mb-1">Application Transmitted</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 text-gray-500 py-20 px-6 border-t-[12px] border-flag-gold">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-16">
+            <div class="col-span-1 md:col-span-1">
+                <!-- Recreated Government Logo in Footer -->
+                <div class="logo-container mb-8">
+                    <div class="h-10 w-[2px] bg-white"></div>
+                    <div class="flex flex-col">
+                        <svg class="w-6 h-8 mb-1" viewBox="0 0 40 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 5L35 25L20 45L5 25L20 5Z" fill="#00c800" stroke="#ffd700" stroke-width="2"/>
+                        </svg>
+                        <span class="text-[10px] font-black uppercase tracking-tight text-white leading-none">Sementrian Government</span>
+                    </div>
+                </div>
+                <p class="text-sm leading-relaxed mb-6">Building a sovereign future upon the pillars of science, sustainability, and absolute digital liberty.</p>
+            </div>
+            
+            <div>
+                <h5 class="text-white font-bold mb-8 uppercase text-xs tracking-[0.3em]">Governance</h5>
+                <ul class="space-y-4 text-sm font-medium">
+                    <li><a href="#" class="hover:text-flag-gold transition">The Constitution</a></li>
+                    <li><a href="#" class="hover:text-flag-gold transition">Legislative Registry</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="text-white font-bold mb-8 uppercase text-xs tracking-[0.3em]">E-Services</h5>
+                <ul class="space-y-4 text-sm font-medium">
+                    <li><a href="#" class="hover:text-flag-gold transition">Digital Passport</a></li>
+                    <li><a href="#" class="hover:text-flag-gold transition">Visa Application</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="text-white font-bold mb-8 uppercase text-xs tracking-[0.3em]">Gazette Signup</h5>
+                <div class="flex">
+                    <input type="text" placeholder="Official email" class="bg-gray-900 border border-gray-800 rounded-l-2xl px-5 py-4 w-full text-xs focus:ring-1 focus:ring-flag-gold focus:outline-none focus:border-flag-gold">
+                    <button class="bg-flag-gold text-gray-900 px-6 py-4 rounded-r-2xl hover:bg-yellow-500 transition shadow-lg">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-20 pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-[9px] uppercase tracking-[0.4em] font-bold">
+            <p>&copy; 2024 The Government of the Republic of Sementria. Sovereignty Enforced.</p>
+        </div>
+    </footer>
+
+    <script>
+        function submitApplication() {
+            const form = document.getElementById('citizenshipForm');
+            const feedback = document.getElementById('formFeedback');
+            form.classList.add('opacity-40');
+            form.style.pointerEvents = 'none';
+            setTimeout(() => {
+                form.classList.add('hidden');
+                feedback.classList.remove('hidden');
+            }, 1800);
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
